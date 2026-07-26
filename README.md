@@ -8,6 +8,7 @@ Skills for building **gesture / attention / spatial** interactions on web and ed
 | `mediapipe-hands` | Grok, Codex, Kimi | Hands landmarks foundation |
 | `webgazer-attention` | Grok, Codex, Kimi | Gaze UX |
 | `ruview-spatial-sensing` | Grok, Codex, Kimi | WiFi CSI / RuView hardware path |
+| `jarvis-holo-lab` | Grok, Codex, Gemini, Kimi | Dual holo assistants JARVIS+SOPHIA |
 
 ## Install (Grok)
 Copy folder into `~/.grok/skills/<name>/SKILL.md`
